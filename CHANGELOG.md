@@ -2,6 +2,10 @@
 
 ## 0.1.0 - Unreleased
 
+### Changed
+
+- Moved the Kyutai reference-voice catalog to Voicefolio; preserved public `kyutai-tts-voices:<id>` values, and did not affect Pocket bundle IDs or predefined voice states.
+
 ### Added
 
 - Non-Python Pocket ONNX bundle catalog repository.

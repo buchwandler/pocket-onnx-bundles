@@ -18,64 +18,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install 'onnxvoice>=0.2.2,<0.3' jsonschema
+      - run: python -m pip install 'onnxvoice>=0.2.2,<0.3'
       - run: python scripts/check_catalog_integrity.py
       - name: Build Pocket bundle catalog
         run: >
           onnxvoice catalog pocket build
           --output catalog/bundles.json
           --source-output catalog/source.json
-      - name: Build Pocket voice-prompt catalog
-        run: >
-          onnxvoice catalog pocket prompts build
-          --repository kyutai/tts-voices
-          --revision main
-          --output catalog/voice-prompts.json
-          --source-output catalog/voice-prompts-source.json
       - name: Verify generated catalogs
         run: |
           python scripts/check_catalog_integrity.py
           onnxvoice catalog pocket verify --catalog catalog/bundles.json --source catalog/source.json
-          onnxvoice catalog pocket prompts verify --catalog catalog/voice-prompts.json --source catalog/voice-prompts-source.json
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          from jsonschema import Draft202012Validator
-
-          schema = json.loads(Path("schemas/voice-prompt-catalog.schema.json").read_text(encoding="utf-8"))
-          catalog = json.loads(Path("catalog/voice-prompts.json").read_text(encoding="utf-8"))
-          Draft202012Validator(schema).validate(catalog)
-          PY
       - name: Assert deterministic catalog rebuild
         run: |
           cp catalog/bundles.json /tmp/pocket-bundles-first.json
           cp catalog/source.json /tmp/pocket-source-first.json
-          cp catalog/voice-prompts.json /tmp/voice-prompts-first.json
-          cp catalog/voice-prompts-source.json /tmp/voice-prompts-source-first.json
-          expected_prompt_revision="$(python -c 'import json; print(json.load(open("/tmp/voice-prompts-first.json"))["source"]["revision"])')"
           onnxvoice catalog pocket build --output catalog/bundles.json --source-output catalog/source.json
-          onnxvoice catalog pocket prompts build --repository kyutai/tts-voices --revision main --output catalog/voice-prompts.json --source-output catalog/voice-prompts-source.json
-          actual_prompt_revision="$(python -c 'import json; print(json.load(open("catalog/voice-prompts.json"))["source"]["revision"])')"
-          test "$actual_prompt_revision" = "$expected_prompt_revision"
           cmp --silent /tmp/pocket-bundles-first.json catalog/bundles.json
           cmp --silent /tmp/pocket-source-first.json catalog/source.json
-          cmp --silent /tmp/voice-prompts-first.json catalog/voice-prompts.json
-          cmp --silent /tmp/voice-prompts-source-first.json catalog/voice-prompts-source.json
           python scripts/check_catalog_integrity.py
           onnxvoice catalog pocket verify --catalog catalog/bundles.json --source catalog/source.json
-          onnxvoice catalog pocket prompts verify --catalog catalog/voice-prompts.json --source catalog/voice-prompts-source.json
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          from jsonschema import Draft202012Validator
-
-          schema = json.loads(Path("schemas/voice-prompt-catalog.schema.json").read_text(encoding="utf-8"))
-          catalog = json.loads(Path("catalog/voice-prompts.json").read_text(encoding="utf-8"))
-          Draft202012Validator(schema).validate(catalog)
-          PY
       - name: Commit and publish verified catalog change
         run: |
-          catalog_paths="catalog/bundles.json catalog/source.json catalog/voice-prompts.json catalog/voice-prompts-source.json"
+          catalog_paths="catalog/bundles.json catalog/source.json"
           if [ -z "$(git status --porcelain -- $catalog_paths)" ]; then
             echo "Catalog unchanged"
             exit 0
@@ -83,26 +48,14 @@ jobs:
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add $catalog_paths
-          git commit -m "chore: refresh Pocket catalogs"
+          git commit -m "chore: refresh Pocket bundle catalog"
           git pull --rebase origin main
           onnxvoice catalog pocket build --output catalog/bundles.json --source-output catalog/source.json
-          onnxvoice catalog pocket prompts build --repository kyutai/tts-voices --revision main --output catalog/voice-prompts.json --source-output catalog/voice-prompts-source.json
           python scripts/check_catalog_integrity.py
           onnxvoice catalog pocket verify --catalog catalog/bundles.json --source catalog/source.json
-          onnxvoice catalog pocket prompts verify --catalog catalog/voice-prompts.json --source catalog/voice-prompts-source.json
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          from jsonschema import Draft202012Validator
-
-          schema = json.loads(Path("schemas/voice-prompt-catalog.schema.json").read_text(encoding="utf-8"))
-          catalog = json.loads(Path("catalog/voice-prompts.json").read_text(encoding="utf-8"))
-          Draft202012Validator(schema).validate(catalog)
-          PY
           if [ -n "$(git status --porcelain -- $catalog_paths)" ]; then
             git add $catalog_paths
-            git commit -m "chore: reconcile Pocket catalogs after rebase"
+            git commit -m "chore: reconcile Pocket bundle catalog after rebase"
           fi
           onnxvoice catalog pocket verify --catalog catalog/bundles.json --source catalog/source.json
-          onnxvoice catalog pocket prompts verify --catalog catalog/voice-prompts.json --source catalog/voice-prompts-source.json
           git push origin HEAD:main
