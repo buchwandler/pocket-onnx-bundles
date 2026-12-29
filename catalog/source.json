@@ -4,7 +4,7 @@
   "license": "cc-by-4.0",
   "provider": "huggingface",
   "repository": "theoracleguy/pocket-tts-onnx-v2",
-  "requested_revision": "0c029662c84b23f8c61496528a9379884984670f",
+  "requested_revision": "main",
   "revision": "0c029662c84b23f8c61496528a9379884984670f",
   "schema": 1,
   "snapshot_note": "Kyutai's CC BY 4.0 model use restrictions apply. Native voice states are separate, gated, non-redistributable references pinned per bundle."
