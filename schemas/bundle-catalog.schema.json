@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/buchwandler/pocket-onnx-bundles/schema/v1",
+  "$id": "https://github.com/buchwandler/pocket-onnx-bundles/schema/v2",
   "title": "Pocket ONNX bundle catalog",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema", "kind", "source", "bundles"],
+  "required": ["schema", "kind", "source", "bundles", "voice_sources"],
   "properties": {
-    "schema": {"const": 1},
+    "schema": {"const": 2},
     "kind": {"const": "pocket-onnx-bundle-catalog"},
     "source": {"$ref": "#/$defs/source"},
     "bundles": {
@@ -14,6 +14,12 @@
       "minProperties": 1,
       "propertyNames": {"$ref": "#/$defs/safeName"},
       "additionalProperties": {"$ref": "#/$defs/bundle"}
+    },
+    "voice_sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kokoro"],
+      "properties": {"kokoro": {"$ref": "#/$defs/kokoroSource"}}
     }
   },
   "$defs": {
@@ -96,6 +102,60 @@
       },
       "anyOf": [{"required": ["url"]}, {"required": ["resolver"]}]
     },
+    "kokoroSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "repository", "requested_revision", "revision", "license", "voicepack_license", "voice_count", "bundle_count", "artifact_count"],
+      "properties": {
+        "provider": {"const": "huggingface"},
+        "repository": {"const": "lineofflight/pocket-tts-kokoro-voices"},
+        "requested_revision": {"type": "string", "minLength": 1},
+        "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "license": {"const": "cc-by-4.0"},
+        "voicepack_license": {"const": "apache-2.0"},
+        "voice_count": {"type": "integer", "minimum": 1},
+        "bundle_count": {"type": "integer", "minimum": 1},
+        "artifact_count": {"type": "integer", "minimum": 1}
+      }
+    },
+    "kokoroVoiceState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "display_name", "compatible_bundle", "representation", "source", "access", "format", "size", "sha256", "url", "resolver"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^kokoro:[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+        "name": {"$ref": "#/$defs/safeName"},
+        "display_name": {"$ref": "#/$defs/safeName"},
+        "compatible_bundle": {"$ref": "#/$defs/safeName"},
+        "representation": {"const": "pocket-flow-lm-state"},
+        "source": {
+          "type": "object", "additionalProperties": false,
+          "required": ["provider", "repository", "revision", "path"],
+          "properties": {
+            "provider": {"const": "huggingface"},
+            "repository": {"const": "lineofflight/pocket-tts-kokoro-voices"},
+            "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+            "path": {"$ref": "#/$defs/relativePath"}
+          }
+        },
+        "access": {
+          "type": "object", "additionalProperties": false,
+          "required": ["gated", "distribution", "state_license", "voicepack_license", "additional_license"],
+          "properties": {
+            "gated": {"const": false},
+            "distribution": {"const": "download-from-source"},
+            "state_license": {"const": "cc-by-4.0"},
+            "voicepack_license": {"const": "apache-2.0"},
+            "additional_license": {"enum": [null, "cc-by-4.0"]}
+          }
+        },
+        "format": {"const": "safetensors"},
+        "size": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "url": {"type": "string", "pattern": "^https://huggingface\\.co/lineofflight/pocket-tts-kokoro-voices/resolve/[0-9a-f]{40}/.+\\?download=true$"},
+        "resolver": {"const": "huggingface_hub"}
+      }
+    },
     "bundle": {
       "type": "object",
       "additionalProperties": false,
@@ -113,6 +173,7 @@
         "pad_with_spaces_for_short_inputs": {"type": "boolean"},
         "predefined_voice_names": {"type": "array", "items": {"$ref": "#/$defs/safeName"}, "uniqueItems": true},
         "voice_states": {"type": "array", "items": {"$ref": "#/$defs/voiceState"}, "uniqueItems": true},
+        "kokoro_voice_states": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/kokoroVoiceState"}, "uniqueItems": true},
         "profiles": {
           "type": "object",
           "minProperties": 1,

@@ -16,6 +16,7 @@ REVISION_RE = re.compile(r"^[0-9a-f]{40}$")
 SAFE_NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]*$")
 REPOSITORY = "theoracleguy/pocket-tts-onnx-v2"
 VOICE_REPOSITORY = "kyutai/pocket-tts"
+KOKORO_REPOSITORY = "lineofflight/pocket-tts-kokoro-voices"
 STATIC_ROLES = {"bundle_metadata", "tokenizer", "bos_conditioning"}
 GRAPH_ROLES = {"flow_lm_main", "flow_lm_flow", "mimi_decoder", "text_conditioner"}
 PROFILE = {
@@ -55,6 +56,73 @@ def _expected_url(repository: str, revision: str, path: str) -> str:
     return f"https://huggingface.co/{repo}/resolve/{revision}/{asset}?download=true"
 
 
+
+def _validate_kokoro_states(
+    bundle_id: str, states: object, source: dict[str, object], errors: list[str]
+) -> list[str]:
+    if not isinstance(states, list):
+        errors.append(f"{bundle_id}: Kokoro voice states must be an array")
+        return []
+    ids: list[str] = []
+    for index, state in enumerate(states):
+        label = f"{bundle_id}.kokoro_voice_states[{index}]"
+        if not isinstance(state, dict):
+            errors.append(f"{label}: state must be an object")
+            continue
+        name = state.get("name")
+        provider_id = state.get("id")
+        if not isinstance(name, str) or SAFE_NAME_RE.fullmatch(name) is None:
+            errors.append(f"{label}: unsafe voice name")
+            continue
+        if provider_id != f"kokoro:{name}" or state.get("display_name") != name:
+            errors.append(f"{label}: provider-qualified id or display name is invalid")
+        ids.append(f"kokoro:{name}")
+        if state.get("compatible_bundle") != bundle_id:
+            errors.append(f"{label}: compatible_bundle does not match bundle")
+        if state.get("representation") != "pocket-flow-lm-state":
+            errors.append(f"{label}: unsupported Pocket voice representation")
+        state_source = state.get("source")
+        if not isinstance(state_source, dict):
+            errors.append(f"{label}: source must be an object")
+            continue
+        state_revision = source.get("revision")
+        state_path = f"{bundle_id}/{name}.safetensors"
+        if (
+            state_source.get("provider") != "huggingface"
+            or state_source.get("repository") != KOKORO_REPOSITORY
+            or state_source.get("revision") != state_revision
+            or state_source.get("path") != state_path
+        ):
+            errors.append(f"{label}: source is not pinned to the provider snapshot")
+        access = state.get("access")
+        if not isinstance(access, dict) or (
+            access.get("gated") is not False
+            or access.get("distribution") != "download-from-source"
+            or access.get("state_license") != "cc-by-4.0"
+            or access.get("voicepack_license") != "apache-2.0"
+            or access.get("additional_license") != ("cc-by-4.0" if name == "ff_siwis" else None)
+        ):
+            errors.append(f"{label}: access or license metadata is invalid")
+        if state.get("format") != "safetensors":
+            errors.append(f"{label}: format must be safetensors")
+        if not _is_positive_int(state.get("size")):
+            errors.append(f"{label}: size must be a positive integer")
+        digest = state.get("sha256")
+        if not isinstance(digest, str) or SHA256_RE.fullmatch(digest) is None:
+            errors.append(f"{label}: sha256 must be 64 lowercase hexadecimal characters")
+        if isinstance(state_revision, str):
+            expected_url = _expected_url(KOKORO_REPOSITORY, state_revision, state_path)
+            if state.get("url") != expected_url:
+                errors.append(f"{label}: URL is not pinned to its provider source")
+        if state.get("resolver") != "huggingface_hub":
+            errors.append(f"{label}: resolver must be huggingface_hub")
+    if ids != sorted(ids) or len(ids) != len(set(ids)):
+        errors.append(f"{bundle_id}: Kokoro voice ids must be unique and sorted")
+    if len(ids) != source.get("voice_count"):
+        errors.append(f"{bundle_id}: Kokoro voice count does not match provider source")
+    return ids
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
@@ -67,12 +135,12 @@ def main() -> int:
     if not isinstance(catalog, dict) or not isinstance(source_document, dict):
         errors.append("catalog and source record must be JSON objects")
     else:
-        if set(catalog) != {"schema", "kind", "source", "bundles"}:
+        if set(catalog) != {"schema", "kind", "source", "bundles", "voice_sources"}:
             errors.append(
-                "bundle catalog must contain exactly schema, kind, source, and bundles"
+                "bundle catalog must contain exactly schema, kind, source, bundles, and voice_sources"
             )
-        if type(catalog.get("schema")) is not int or catalog["schema"] != 1:
-            errors.append("bundle catalog schema must be 1")
+        if type(catalog.get("schema")) is not int or catalog["schema"] != 2:
+            errors.append("bundle catalog schema must be 2")
         if catalog.get("kind") != "pocket-onnx-bundle-catalog":
             errors.append("bundle catalog kind is invalid")
         if (
@@ -119,7 +187,43 @@ def main() -> int:
         if source_document.get("bundle_count") != len(bundles):
             errors.append("source record bundle_count does not match the catalog")
 
+
+        raw_voice_sources = catalog.get("voice_sources")
+        kokoro_source: dict[str, object] = {}
+        if not isinstance(raw_voice_sources, dict) or set(raw_voice_sources) != {"kokoro"}:
+            errors.append("voice_sources must contain exactly the Kokoro provider")
+        elif not isinstance(raw_voice_sources.get("kokoro"), dict):
+            errors.append("Kokoro provider source must be an object")
+        else:
+            kokoro_source = raw_voice_sources["kokoro"]
+            required_kokoro_fields = {
+                "provider", "repository", "requested_revision", "revision", "license",
+                "voicepack_license", "voice_count", "bundle_count", "artifact_count",
+            }
+            if set(kokoro_source) != required_kokoro_fields:
+                errors.append("Kokoro provider source has invalid fields")
+            if kokoro_source.get("provider") != "huggingface":
+                errors.append("Kokoro provider must be huggingface")
+            if kokoro_source.get("repository") != KOKORO_REPOSITORY:
+                errors.append(f"Kokoro repository must be {KOKORO_REPOSITORY!r}")
+            if not isinstance(kokoro_source.get("requested_revision"), str) or not kokoro_source["requested_revision"]:
+                errors.append("Kokoro requested_revision must be non-empty")
+            kokoro_revision = kokoro_source.get("revision")
+            if not isinstance(kokoro_revision, str) or REVISION_RE.fullmatch(kokoro_revision) is None:
+                errors.append("Kokoro revision must be a lowercase 40-character SHA")
+            if kokoro_source.get("license") != "cc-by-4.0":
+                errors.append("Kokoro state license must be cc-by-4.0")
+            if kokoro_source.get("voicepack_license") != "apache-2.0":
+                errors.append("Kokoro voicepack license must be apache-2.0")
+            if kokoro_source.get("bundle_count") != len(bundles):
+                errors.append("Kokoro bundle_count does not match the catalog")
+            if kokoro_source.get("artifact_count") != (
+                kokoro_source.get("voice_count", 0) * len(bundles)
+                if _is_positive_int(kokoro_source.get("voice_count")) else -1
+            ):
+                errors.append("Kokoro artifact_count does not match voice and bundle counts")
         bundle_ids = set(bundles)
+        kokoro_inventories: list[list[str]] = []
         seen_aliases: set[str] = set()
         artifact_count = 0
         for bundle_id, bundle in bundles.items():
@@ -298,7 +402,14 @@ def main() -> int:
                 errors.append(
                     f"{label}: predefined voice names do not match pinned native states"
                 )
+            kokoro_inventories.append(
+                _validate_kokoro_states(label, bundle.get("kokoro_voice_states"), kokoro_source, errors)
+            )
 
+    if kokoro_inventories:
+        first_inventory = kokoro_inventories[0]
+        if any(inventory != first_inventory for inventory in kokoro_inventories[1:]):
+            errors.append("Kokoro voice inventories must be identical across Pocket bundles")
     if errors:
         print("Catalog integrity check failed:", file=sys.stderr)
         for error in errors:
