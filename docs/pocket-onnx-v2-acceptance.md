@@ -2,19 +2,19 @@
 
 ## Status
 
-This is an evidence report for the current uncommitted migration work. It is not a release approval and does not claim that every acceptance criterion has passed. The pinned model snapshot is `theoracleguy/pocket-tts-onnx-v2@0c029662c84b23f8c61496528a9379884984670f`. It contains seven language bundles and one mixed profile per bundle: int8 Flow-LM main with float32 flow, decoder, text conditioner, and BOS conditioning.
+This evidence report records the Pocket ONNX v2 migration and current release state. It is not a release approval and does not claim that every acceptance criterion has passed. The pinned model snapshot is `theoracleguy/pocket-tts-onnx-v2@0c029662c84b23f8c61496528a9379884984670f`. It contains seven language bundles and one mixed profile per bundle: int8 Flow-LM main with float32 flow, decoder, text conditioner, and BOS conditioning.
 
-The current machine can run every v2 graph and install/open every bundle through OnnxVoice. Full PocketSynth text synthesis was verified offline for English with cached `alba` state. The remaining six native voice-state files are gated, non-redistributable references and were not present in the local cache. Attempts to retrieve the Dutch state failed because DNS resolution to Hugging Face was unavailable. The upstream PyTorch reference package and checkout were also unavailable, so an independent reference comparison was not run. These gaps prevent a claim of end-to-end synthesis and reference parity for every advertised language.
+After the compatible OnnxVoice 0.2.19 release became available, Hugging Face access succeeded. Exact pinned `alba` voice states for all seven bundles were fetched and checked against catalog sizes and SHA-256 values. Every advertised bundle completed native-voice PocketSynth text synthesis both online and from an installed offline cache. Paired duration and runtime comparisons were also run against the official PyTorch reference at `796abfa0037a4172e9334566b3cfbf6df8eec240`, using matching text, voice-state pins, and generation settings. The evidence records timing and output-length differences, not subjective audio quality or exact waveform parity.
 
 ## Repository and environment
 
-No commits or releases were created. Baseline HEADs recorded for the implementation are:
+No repository commits were created by this run. OnnxVoice 0.2.19 and PocketSynth 0.2.8 are now released; both PyPI wheels were downloaded by exact version, hashed, installed into temporary targets, and exercised. The current remotes contain the migration commits. The v2 catalog is on `origin/main`, but a GitHub Actions refresh has not yet been verified on that catalog commit.
 
-| Repository | Baseline HEAD |
-|---|---|
-| `pocket-onnx-bundles` | `9a80f9f11bbaa4e30a8b12b83558e95192ff4cb5` |
-| `onnxvoice` | `252957c1199e83f03430f7fa70fb0db0ff043f72` |
-| `pocketsynth` | `94ae50d47b84999a8aa66a225d7b66cb473a858e` |
+| Repository | Task-start HEAD | Current `origin/main` | Release tag |
+|---|---|---|---|
+| `pocket-onnx-bundles` | `9a80f9f11bbaa4e30a8b12b83558e95192ff4cb5` | `e2d31d56ce75ad03ec64ce23c6cd7dea623c217c` | none |
+| `onnxvoice` | `252957c1199e83f03430f7fa70fb0db0ff043f72` | `86807d0dedebd15c61531649d54581b707dbc508` | `v0.2.19` |
+| `pocketsynth` | `94ae50d47b84999a8aa66a225d7b66cb473a858e` | `b570db6be8d51cda5a26ff516074468cb4f54943` | `v0.2.8` |
 
 Benchmarks ran in WSL2 on Linux x86_64, Intel Core Ultra 7 355, 8 reported CPUs, Python 3.13.17, and ONNX Runtime CPU. Host memory was 27 GiB. Model files came from `/tmp/pocket-onnx-v2-pinned`, matching the pinned v2 inventory. All reported audio sample rates were 24 kHz.
 
@@ -31,8 +31,24 @@ Benchmarks ran in WSL2 on Linux x86_64, Intel Core Ultra 7 355, 8 reported CPUs,
 | OnnxVoice current-worktree Pocket catalog verification | 7 bundles verified (`check-0078`) |
 | Managed local-catalog CPU install/open smoke | Passed for all seven bundles (`check-0080`) |
 | Real local-bundle CPU graph smoke | Passed for all seven bundles (`check-0081`) |
+| PyPI OnnxVoice 0.2.19 wheel download and import from the wheel target | Passed (`check-0093`, `check-0094`) |
+| Native voice-state download, catalog size and SHA-256 verification | Passed for all seven languages (`check-0091`, `check-0092`) |
+| PocketSynth native-voice online and installed-offline text synthesis | Passed for all seven languages (`check-0086`, `check-0087`, `check-0088`) |
+| Paired PyTorch-reference comparisons using the published OnnxVoice 0.2.19 wheel | Passed for all seven languages (`check-0095`, `check-0096`) |
+| PyPI OnnxVoice 0.2.19 and PocketSynth 0.2.8 wheel download | Passed (`check-0100`) |
+| Published-wheel sizes and SHA-256 verification | Passed (`check-0101`) |
+| PocketSynth 0.2.8 wheel installed in a temporary target | Passed (`check-0102`) |
+| Published-wheel online/offline synthesis | Passed for all seven languages (`check-0103`, `check-0104`) |
+| Local deterministic catalog build and verify using the published OnnxVoice wheel | Passed twice at the same resolved snapshot (`check-0106`, `check-0107`) |
 
-The repository `pocket-onnx-bundles` has no pytest tests. Its integrity script and the current OnnxVoice source-tree verifier are the applicable checks. The installed CLI in this environment reports OnnxVoice 0.2.18 and rejected the v2 catalog because that older version still requires a Mimi encoder (`check-0077`). The source-tree verifier for the pending compatible OnnxVoice change passes. Do not enable refresh automation until the required `onnxvoice>=0.2.19,<0.3` release is available.
+| Published OnnxVoice wheel installed with the `pocket` extra | Passed (`check-0113`) |
+| Build and verify using the published wheel with the `pocket` extra | 7 bundles passed (`check-0114`) |
+
+| Current catalog integrity and published-wheel verify | Passed (`check-0108`, `check-0109`) |
+| Release tag and `origin/main` relationship | Verified (`check-0110`) |
+| GitHub refresh status | User run #87 failed because the workflow omitted the `pocket` extra; local workflow fix is validated (`check-0113`, `check-0114`) |
+
+The repository `pocket-onnx-bundles` has no pytest tests; its integrity script and OnnxVoice catalog verification are applicable. The published wheels are `pocketsynth-0.2.8-py3-none-any.whl` (51,422 bytes, SHA-256 `86bce5e08bf5891d573ec321f4f77376f1523c4ebcff0c2db3287a1a41f400d9`) and `onnxvoice-0.2.19-py3-none-any.whl` (345,854 bytes, SHA-256 `3ab24d8a065576681e6daca894b79dd74d2f8ed92a4fff4e3875ec7bbe12d45b`). The daily refresh schedule remains enabled for 04:37 UTC. The user's manual run #87 reached the current v2 workflow but failed during catalog build because the workflow installed `onnxvoice` without the required `[pocket]` extra. I changed both workflow install lines to `onnxvoice[pocket]>=0.2.19,<0.3`. That extra was installed from the published OnnxVoice 0.2.19 wheel in a temporary target, and the same install built and verified seven bundles (`check-0113`, `check-0114`). These workflow edits are local and must reach `main` before rerunning. The local refresh build remains deterministic and differs from the checked-in catalog only in `source.requested_revision`; a post-cutover scheduled run is still pending.
 
 An initial managed benchmark attempt reused the shared pre-v2 catalog cache and failed before model inference (`check-0074`). The later isolated local-catalog runs passed for all seven bundles (`check-0080`), so the initial failure was a probe/cache setup issue, not a model result.
 
@@ -52,25 +68,41 @@ The full OnnxVoice Ruff format check also reported an existing formatting differ
 | `portuguese` | 1.12, 1.12, 1.12 | 4.72, 2.48, 2.47 |
 | `spanish` | 5.12, 5.12, 5.12 | 1.89, 1.65, 1.27 |
 
-Every attempt returned finite, non-empty audio at 24 kHz. Several attempts reached the 64-frame ceiling without an EOS step. These token-only diagnostics are not an intelligibility result. RTFs are slower than real time on this CPU and are not compared to the upstream reference because it was unavailable.
+Every attempt returned finite, non-empty audio at 24 kHz. Several reached the 64-frame ceiling without an EOS step. These token-only outputs establish graph execution, not intelligibility. Reference comparisons are reported below.
 
-## PocketSynth offline synthesis
+## PocketSynth online, offline, and reference synthesis
 
-A real end-to-end PocketSynth run installed the pinned English bundle from local verified files, opened it offline, prepared the cached native `alba` state, synthesized fixed English text twice, and wrote `/tmp/pocket-v2-bench/english-pocketsynth-offline.wav`. The exact benchmark report is `/tmp/pocket-v2-bench/english-pocketsynth-offline.json`.
+After access was restored, each bundle was installed from the pinned local ONNX artifacts, and its separately pinned `alba` state was downloaded through the configured Hugging Face access. Each state matched the catalog size and SHA-256. A fixed language-specific sentence was synthesized online, then again with the same installed bundle and cached state in offline mode. The final online/offline matrix used the published PocketSynth 0.2.8 and OnnxVoice 0.2.19 wheels, imported from temporary install targets, on CPU.
 
-| Run | Audio duration | Wall duration | RTF |
+| Language | Online audio | Online RTF | Offline audio | Offline RTF | Peak RSS |
+|---|---:|---:|---:|---:|---:|
+| Dutch | 4.64 s | 5.94 | 4.96 s | 5.36 | 891932 KiB |
+| English | 5.52 s | 2.41 | 5.36 s | 1.87 | 876272 KiB |
+| French | 5.36 s | 1.81 | 5.68 s | 2.20 | 879604 KiB |
+| German | 5.92 s | 2.28 | 5.68 s | 1.86 | 878884 KiB |
+| Italian | 5.84 s | 1.78 | 5.04 s | 1.96 | 862952 KiB |
+| Portuguese | 10.16 s | 3.27 | 7.12 s | 2.56 | 1039836 KiB |
+| Spanish | 7.60 s | 2.55 | 6.96 s | 2.46 | 976160 KiB |
+
+All output was 24 kHz. RTF is wall time divided by generated audio duration. Offline runs reused the installed bundle and locally cached state without network access (`check-0103`, `check-0104`). Output WAVs and detailed JSON reports remain under `/tmp/pocket-v2-bench` and were not copied into the repository.
+
+A paired comparison used the official PyTorch source at commit `796abfa0037a4172e9334566b3cfbf6df8eec240`. The reference language config pins its model weights, and both backends used the same catalog-pinned `alba` state, sentence, temperature 0.3, one sampler step, and eight frames after EOS. The published OnnxVoice 0.2.19 wheel was used for the ONNX side.
+
+| Language | PyTorch audio / RTF | ONNX audio / RTF | Duration difference |
 |---|---:|---:|---:|
-| 1 | 4.80 s | 10.16 s | 2.12 |
-| 2 | 4.40 s | 9.43 s | 2.14 |
+| Dutch | 4.48 s / 1.19 | 5.12 s / 3.34 | +14.3% |
+| English | 4.88 s / 2.16 | 4.88 s / 4.88 | 0.0% |
+| French | 5.20 s / 1.57 | 5.68 s / 2.66 | +9.2% |
+| German | 5.12 s / 1.52 | 4.72 s / 3.67 | -7.8% |
+| Italian | 4.88 s / 1.14 | 5.68 s / 3.64 | +16.4% |
+| Portuguese | 6.32 s / 2.23 | 7.12 s / 4.79 | +12.7% |
+| Spanish | 6.24 s / 1.46 | 7.68 s / 2.92 | +23.1% |
 
-Offline runtime open took 0.205 s, voice preparation took 0.146 s, peak process RSS was 782344 KiB, and output sample rate was 24 kHz (`check-0082`). No streaming interface exists, so first-audio latency is not measurable.
-
+This is one stochastic sample per language. The ONNX API has no public seed control, so the two waveforms are not sample-aligned. These measurements establish CPU execution and compare duration and timing only. They do not establish intelligibility, perceptual similarity, or exact audio parity. The ONNX runs were slower than the PyTorch reference in this matrix, and generated durations differed by up to 23.1%. Treat this as a performance and quality review item, not as evidence of parity. Reference and ONNX WAVs plus per-run JSON are in `/tmp/pocket-v2-bench/reference-comparison`.
 ## Limitations and remaining acceptance gaps
-
 - The v2 export has no Mimi encoder. WAV reference cloning remains unsupported and is rejected. Voicefolio prompt metadata is inspectable but is not a synthesis input.
-- Native voice states are separate gated, non-redistributable files. Only the English `alba` state with catalog SHA-256 `5850f417028fb2bf6de31e5e395e56ee7a21ac0e52ef31aebd4a6a2847d72e9c` was present locally. The six other language `alba` states were unavailable. A download attempt failed with `Temporary failure in name resolution`; no gated assets were added to the repository.
-- End-to-end text synthesis with native voices was not verified for Dutch, French, German, Italian, Portuguese, or Spanish. Local graph smoke tests do not substitute for these checks.
-- The upstream `pocket_tts` reference package and source checkout were unavailable. Independent reference comparisons, quality tolerances, and language-specific intelligibility checks remain outstanding.
-- Pocket inference exposes no streaming or cancellation API. The supported surface rejects unsupported options; first-audio latency and cancellation behavior are therefore not applicable to this API.
-- The measured RTFs exceed 1.0 on this CPU. No performance baseline from the reference implementation was available, so no regression or parity conclusion is made.
-- The compatible OnnxVoice release and coordinated catalog cutover remain pending. Do not claim release completion or enable the scheduled refresh until the compatible release is published and the cutover sequence is verified.
+- Native voice states remain separate gated, non-redistributable files. All seven exact `alba` states were fetched for these tests and matched their catalog pins. They remain outside the repository.
+- All seven language bundles completed online and installed-offline native-voice synthesis. A single fixed sentence per language is not a complete language-quality evaluation. No ASR scoring or human listening was performed.
+- PyTorch reference comparisons used the pinned official source and identical state, text, and generation settings. Single-run duration differences ranged from -7.8% to +23.1%, and ONNX RTF was higher in these runs. The ONNX API exposes no seed setting, so exact waveform parity was not measured. Further performance and perceptual review is warranted before treating these measurements as a quality claim.
+- Pocket inference exposes no streaming or cancellation API. The supported surface rejects unsupported options; first-audio latency and cancellation behavior are not applicable to this API.
+- The user's manual current-head run #87 failed during catalog build because both workflows installed base OnnxVoice without its `pocket` extra. Both workflow files now request `onnxvoice[pocket]>=0.2.19,<0.3`; the published 0.2.19 wheel with that extra successfully built and verified seven bundles locally (`check-0113`, `check-0114`). These workflow edits remain local. A successful remote manual run and a post-cutover scheduled run are still required before todo-0010 can be completed.

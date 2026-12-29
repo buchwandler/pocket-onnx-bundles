@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install 'onnxvoice>=0.2.19,<0.3'
+      - run: python -m pip install 'onnxvoice[pocket]>=0.2.19,<0.3'
       - run: python scripts/check_catalog_integrity.py
       - name: Build Pocket v2 catalog and lock the resolved revision
         run: |
