@@ -1,11 +1,11 @@
 {
-  "bundle_count": 10,
+  "bundle_count": 7,
   "bundle_root": "onnx",
   "license": "cc-by-4.0",
   "provider": "huggingface",
-  "repository": "KevinAHM/pocket-tts-onnx",
-  "requested_revision": "main",
-  "revision": "58a6d00cf13d239b6748cb0769f35c580a8f606c",
+  "repository": "theoracleguy/pocket-tts-onnx-v2",
+  "requested_revision": "0c029662c84b23f8c61496528a9379884984670f",
+  "revision": "0c029662c84b23f8c61496528a9379884984670f",
   "schema": 1,
-  "snapshot_note": null
+  "snapshot_note": "Kyutai's CC BY 4.0 model use restrictions apply. Native voice states are separate, gated, non-redistributable references pinned per bundle."
 }

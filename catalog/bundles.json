@@ -1,146 +1,85 @@
 {
   "bundles": {
-    "english_2026-04": {
+    "dutch": {
       "aliases": [
-        "english",
-        "en",
-        "english_2026_04"
+        "nl",
+        "dutch_6l"
       ],
       "artifacts": [
         {
           "filename": "bundle.json",
           "format": "json",
-          "path": "onnx/english_2026-04/bundle.json",
+          "path": "onnx/dutch/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "bab643150f437f37df080a710520ff39ed9ebd9a339f8ebdc739f7eddfc28b3f",
-          "size": 24381,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/bundle.json?download=true"
+          "sha256": "cc8abd6b625e7d1765b034ad8a829687df268928edd02ebcd2713ed93943264e",
+          "size": 25442,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
           "format": "model",
-          "path": "onnx/english_2026-04/tokenizer.model",
+          "path": "onnx/dutch/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "d461765ae179566678c93091c5fa6f2984c31bbe990bf1aa62d92c64d91bc3f6",
-          "size": 59339,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/tokenizer.model?download=true"
+          "sha256": "6f99bae414f08c9cb88a3370204afc5e860dbfa0e3df074be423c84f91990d6b",
+          "size": 59454,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
           "format": "npy",
-          "path": "onnx/english_2026-04/bos_before_voice.npy",
+          "path": "onnx/dutch/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "f46edf4f7007b7ba4ea58831f49d003e59e167b4641c44bb3addfe9231a780b1",
+          "sha256": "3742d9e48130efe11190f243ce6c41bacb03bde30a4b6d2525cb7e52974d2d09",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "6d18315e2c33ca3e3aa4a4e3dca22f56d007fd823127e24948b37695bf54190f",
-          "size": 302742149,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
           "format": "onnx",
-          "path": "onnx/english_2026-04/flow_lm_main_int8.onnx",
+          "path": "onnx/dutch/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "f9bd8106b79a0192c1c43399ab938fb24900a95c1c599870d75a884e99000116",
+          "sha256": "b4a5ddabcb47a8bc8ad4186f81d049eb49b763c84b9f9d29baee87b356e736c2",
           "size": 76341079,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/flow_lm_main_int8.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
           "format": "onnx",
-          "path": "onnx/english_2026-04/flow_lm_flow.onnx",
+          "path": "onnx/dutch/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "085d239f68897e28fb06e95c743738ad8b8c092ee6dc55f5491313e81ff08062",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "3dd781ee5abee9e195320bf0106bebd6372a852b3b36352524ee78b40554635d",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "ba1ebb5a90ec48e3745f9b9243d7449667599d7852a3813387dad039beba31ee",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
           "format": "onnx",
-          "path": "onnx/english_2026-04/mimi_decoder.onnx",
+          "path": "onnx/dutch/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "86f038caa02a96a0ff9c25526a0ff43a4906c418197ed72d3e30f720ac7ce802",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "3630450a3297a101792a6ac66619ebc70ab916b265e6220c2afaef8b1673f925",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "853e2ca623b8782d94c3745ec6133bfdff7ce33d9b11128bd29ea03f28d76e3d",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "abb46f1ad0b83c3840fe38c3652ab0eda7d1d97a63f1953bbbff5d04d8f4c855",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/mimi_encoder_int8.onnx?download=true"
+          "sha256": "76fe7ea70850ccf0e7c63d114e371c806b591458f3d77da0c6e2d7b66db7b0c5",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
           "format": "onnx",
-          "path": "onnx/english_2026-04/text_conditioner.onnx",
+          "path": "onnx/dutch/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "4ecee995fb69f85c7a7493d11f7b5ee15d9950facc7ab3f5c9c49ef1e03847bb",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/english_2026-04/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "24c0642bff11a4e1435c004d0c2aa6c68e093fadfa35f0f0dba849ac67f25ac3",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/english_2026-04/text_conditioner_int8.onnx?download=true"
+          "sha256": "445669d6dc3fca5aec4928d23fdd430910c6f3c2fdef863f1baa73bc5f4ab038",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/dutch/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
-      "id": "english_2026-04",
-      "language": "en",
+      "id": "dutch",
+      "language": "nl",
       "layers": 6,
       "max_token_per_chunk": 50,
       "metadata": {
@@ -149,8 +88,8 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/english_2026-04"
+        "supports_voice_cloning": false,
+        "upstream_bundle_dir": "onnx/dutch"
       },
       "model_recommended_frames_after_eos": null,
       "pad_with_spaces_for_short_inputs": false,
@@ -165,165 +104,260 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": false,
-      "sample_rate": 24000
+      "sample_rate": 24000,
+      "voice_states": [
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "97382de7d9265cd3cbeb54dab54dd8b3db8e24bc12bdc540ac971be10f5e161a",
+          "size": 6244152,
+          "source": {
+            "path": "languages/dutch/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "b8a7ef6d1584ca3d0d329c6fc77efeb07c09ae9e51de871db2e98373699b80f9",
+          "size": 7178040,
+          "source": {
+            "path": "languages/dutch/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "79e66e9d1f87fe856a9256c2a38cc525d6877bd494c5bdc746f5479c8fa289f8",
+          "size": 6244152,
+          "source": {
+            "path": "languages/dutch/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "c676647359421a79929ab7dce87ecfb5a475d1b153aacbe5fd8e7c2b1b7e6375",
+          "size": 6932280,
+          "source": {
+            "path": "languages/dutch/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "432e93e52dd344c22b8ddc7542976cb1f271b1848d1f1a213eff31081c4bc795",
+          "size": 6440760,
+          "source": {
+            "path": "languages/dutch/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "2bd02cf08f303a2cb42b59eb61c9ef59106b67cec00d317123a329b1c0100f96",
+          "size": 6145848,
+          "source": {
+            "path": "languages/dutch/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "eecdb60c5d62b3ed85e9286ecb539ecb95264ee172a9697cc1b685a87e03a301",
+          "size": 6096696,
+          "source": {
+            "path": "languages/dutch/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "dutch",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "415745f5dfc458eff2bd9eaffbe334a508e25feb90370a06c5ef65d873aef9af",
+          "size": 6244152,
+          "source": {
+            "path": "languages/dutch/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        }
+      ]
     },
-    "french_24l": {
+    "english_2026-10": {
       "aliases": [
-        "french",
-        "fr"
+        "english",
+        "en",
+        "english_2026_10"
       ],
       "artifacts": [
         {
           "filename": "bundle.json",
           "format": "json",
-          "path": "onnx/french_24l/bundle.json",
+          "path": "onnx/english_2026-10/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "8a5fe6c59985e3ccb5a6ccb1ffb2e84ac08488c5bfa704053618851436741427",
-          "size": 42235,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/bundle.json?download=true"
+          "sha256": "0f752e9e071b59be7237a544abde7f7551fccb954a911311ab684a788778f571",
+          "size": 25462,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
           "format": "model",
-          "path": "onnx/french_24l/tokenizer.model",
+          "path": "onnx/english_2026-10/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "521c85bdb2da10618f4be52021ed1cb2a7a6299b040708487f133193f7b305e2",
-          "size": 60173,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/tokenizer.model?download=true"
+          "sha256": "d461765ae179566678c93091c5fa6f2984c31bbe990bf1aa62d92c64d91bc3f6",
+          "size": 59339,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
           "format": "npy",
-          "path": "onnx/french_24l/bos_before_voice.npy",
+          "path": "onnx/english_2026-10/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "5759269802d691d49481b8e06d6a5649da85ea01135e270bd7641e3b091c7237",
+          "sha256": "ba091d858b647e7a1d7e57f3436ecbb03d97bb250fdeae61368d4cd1b6f3d5ea",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "4cf6b6571065467e3804a70cceaad01d16b9435b74d850b48280ca7f4ed15609",
-          "size": 1210441908,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
           "format": "onnx",
-          "path": "onnx/french_24l/flow_lm_main_int8.onnx",
+          "path": "onnx/english_2026-10/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "6130a6b98fae175147d82752263e250fb7b8483c1ef5373753ad335c16f4a129",
-          "size": 305144125,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/flow_lm_main_int8.onnx?download=true"
+          "sha256": "7ff11f5d6d9910ad55d7f0db3a1e059207b73b70158a80472e69ae95b176b33f",
+          "size": 76341079,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
           "format": "onnx",
-          "path": "onnx/french_24l/flow_lm_flow.onnx",
+          "path": "onnx/english_2026-10/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "0a098e70f4848eac523c27c6719b16aea2ac380abd82595624c397df7f0a4d4a",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "d340c549d5a1e0e7b88a0fb26fcae53c3b76486872f4418398a395bb1bc88701",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "a689a0d10530719fe729db5ee2c01677a3b2fbecb9cc9d36b8e4aeab8b83f627",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
           "format": "onnx",
-          "path": "onnx/french_24l/mimi_decoder.onnx",
+          "path": "onnx/english_2026-10/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "7c46912a3e2bf5a6fe372b5f86ff70ea2f5bab26dcc28f6f9603b2b24b3d714a",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "b329ff3de3aa95455d2dee1cf371943dec269dd8711008017501ca129cb18d8c",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "790a82fb8041e1035ec8097c6a277c834664a1f6619397d62f3bb46f71d2bfd4",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "f661fcb2dbf321e763368b48bdc7d6978ea972642f18091ed51f7917ea05cd1b",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/mimi_encoder_int8.onnx?download=true"
+          "sha256": "cac8c3e042ed4fbd9a719742fee44b1c735909945528e91c9f1f05d562dd57ec",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
           "format": "onnx",
-          "path": "onnx/french_24l/text_conditioner.onnx",
+          "path": "onnx/english_2026-10/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "89d1b6ac55e618e42d2bd840438ce918bffb14960475ef091847ca39be641e65",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/french_24l/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "bc74572507e07d9a9fe5d6950552eea79e49b5c503ba268820db9c5fc39f859a",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/french_24l/text_conditioner_int8.onnx?download=true"
+          "sha256": "3406d572f8976c3d5e631582a09d1020070e8b1ed946ea88f8522c8ccd7e455a",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/english_2026-10/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
-      "id": "french_24l",
-      "language": "fr",
-      "layers": 24,
+      "id": "english_2026-10",
+      "language": "en",
+      "layers": 6,
       "max_token_per_chunk": 50,
       "metadata": {
         "conditioning_dim": 1024,
@@ -331,10 +365,10 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/french_24l"
+        "supports_voice_cloning": false,
+        "upstream_bundle_dir": "onnx/english_2026-10"
       },
-      "model_recommended_frames_after_eos": 8,
+      "model_recommended_frames_after_eos": null,
       "pad_with_spaces_for_short_inputs": false,
       "predefined_voice_names": [
         "alba",
@@ -347,23 +381,453 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
+          "text_conditioner": "fp32"
+        }
+      },
+      "remove_semicolons": false,
+      "sample_rate": 24000,
+      "voice_states": [
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "5850f417028fb2bf6de31e5e395e56ee7a21ac0e52ef31aebd4a6a2847d72e9c",
+          "size": 6244152,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "3073cbb90cd659fbfe15aa38449ddd4588c6d6c1a1de64fa36422bbb95f96b4e",
+          "size": 7178040,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "5f0a7ce2562a9320f026bd0694c8cc18f14e8140795f46e08eddb4f1fd410aed",
+          "size": 6244152,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "ea923ff050147966af1c7ebd0978fd16f099ead813dfcd1fd2f927d709307f50",
+          "size": 6932280,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "2c3cde0d2324a9bf4d77dc28f9bfb9fe78e8e1f8c29a412f035fb4855b09fda3",
+          "size": 6440760,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "2bfe465c053195e9650cbdee889de3c941971ced3f2c69f71ad3e91cde202948",
+          "size": 6145848,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "61a8e5b72bdffc69d58b6dc070e0b2e46ad9fc70c420916ab19f40fe111287ec",
+          "size": 6096696,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "english_2026-10",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "05621a1fa88bfe110063dd6fd206d0262891e374a36a04edc309317e961f14c9",
+          "size": 6244152,
+          "source": {
+            "path": "languages/english_2026-10/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "db04f0e653473e5c7333c69686ac92b7460b0c1d"
+          },
+          "url": null
+        }
+      ]
+    },
+    "french": {
+      "aliases": [
+        "fr",
+        "french_6l"
+      ],
+      "artifacts": [
+        {
+          "filename": "bundle.json",
+          "format": "json",
+          "path": "onnx/french/bundle.json",
+          "quality": null,
+          "role": "bundle_metadata",
+          "sha256": "315339fcacae249516ff5c3b2631914dccd22b8e3760c31f944d29a7017b8e37",
+          "size": 25443,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/bundle.json?download=true"
+        },
+        {
+          "filename": "tokenizer.model",
+          "format": "model",
+          "path": "onnx/french/tokenizer.model",
+          "quality": null,
+          "role": "tokenizer",
+          "sha256": "dd8dc8cfad3c4b3711a8629ede27d5be934eb98bcb00462bf91ed40fb8f6f38a",
+          "size": 60690,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/tokenizer.model?download=true"
+        },
+        {
+          "filename": "bos_before_voice.npy",
+          "format": "npy",
+          "path": "onnx/french/bos_before_voice.npy",
+          "quality": null,
+          "role": "bos_conditioning",
+          "sha256": "eef2136f54ed9edd30f7830b290458dff69ab03d0a5f0510e034d222ddae1d0a",
+          "size": 4224,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/bos_before_voice.npy?download=true"
+        },
+        {
+          "filename": "flow_lm_main_int8.onnx",
+          "format": "onnx",
+          "path": "onnx/french/flow_lm_main_int8.onnx",
+          "quality": "int8",
+          "role": "flow_lm_main",
+          "sha256": "0d7893f07a3eea0a9939ecd9a907e90a63252ee1013016c021a87c91a00b3899",
+          "size": 76341079,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/flow_lm_main_int8.onnx?download=true"
+        },
+        {
+          "filename": "flow_lm_flow.onnx",
+          "format": "onnx",
+          "path": "onnx/french/flow_lm_flow.onnx",
+          "quality": "fp32",
+          "role": "flow_lm_flow",
+          "sha256": "9821148dac10dde26b4a6f8694462e95cdfea249ad678f600914641704e5e33e",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/flow_lm_flow.onnx?download=true"
+        },
+        {
+          "filename": "mimi_decoder.onnx",
+          "format": "onnx",
+          "path": "onnx/french/mimi_decoder.onnx",
+          "quality": "fp32",
+          "role": "mimi_decoder",
+          "sha256": "2d25f3fda2a08aee5d1a49793e128e2b9cd2b6bbf452ac53272fcb67f4c5bee7",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/mimi_decoder.onnx?download=true"
+        },
+        {
+          "filename": "text_conditioner.onnx",
+          "format": "onnx",
+          "path": "onnx/french/text_conditioner.onnx",
+          "quality": "fp32",
+          "role": "text_conditioner",
+          "sha256": "3b5805484111b3e1eda9429de0a69e694add479a28b96e094cc962894ad269b7",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/french/text_conditioner.onnx?download=true"
+        }
+      ],
+      "bundle_schema": 2,
+      "id": "french",
+      "language": "fr",
+      "layers": 6,
+      "max_token_per_chunk": 50,
+      "metadata": {
+        "conditioning_dim": 1024,
+        "frame_rate": 12.5,
+        "latent_dim": 32,
+        "predefined_voice_states_bundled": false,
+        "samples_per_frame": 1920,
+        "supports_voice_cloning": false,
+        "upstream_bundle_dir": "onnx/french"
+      },
+      "model_recommended_frames_after_eos": null,
+      "pad_with_spaces_for_short_inputs": false,
+      "predefined_voice_names": [
+        "alba",
+        "azelma",
+        "cosette",
+        "eponine",
+        "fantine",
+        "javert",
+        "jean",
+        "marius"
+      ],
+      "profiles": {
+        "int8": {
+          "flow_lm_flow": "fp32",
+          "flow_lm_main": "int8",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": true,
-      "sample_rate": 24000
+      "sample_rate": 24000,
+      "voice_states": [
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "4c80b1438668290542068bbc9515abd2c267f4cc86764c6633fcde395d1b2681",
+          "size": 6244152,
+          "source": {
+            "path": "languages/french/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "d5f6e1176878323101cecf7595c3a8fd998048a0a5eefb864dbfcc0e453065f8",
+          "size": 7178040,
+          "source": {
+            "path": "languages/french/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "e3c3d60c8c494592f03b2e9b1e963a90b6953229b78d6f6889898066129ebc89",
+          "size": 6244152,
+          "source": {
+            "path": "languages/french/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "8e216220a7e8a69f7aa01ec85db2e63a445f9af6b907c43640a53a1889e6125b",
+          "size": 6932280,
+          "source": {
+            "path": "languages/french/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "2ebba7baef8586851c589226e58414b21386a20dbac4c45746cd4317e51ff57b",
+          "size": 6440760,
+          "source": {
+            "path": "languages/french/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "de53da3263a749289bfed884faab4aba87541133828af506412f88becd3adbc1",
+          "size": 6145848,
+          "source": {
+            "path": "languages/french/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "698dd19a1a4e0ab59f7a82d245caa3130390d1d1d09d49d134c036069b2aceef",
+          "size": 6096696,
+          "source": {
+            "path": "languages/french/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        },
+        {
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "french",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "f2b741148f2bc01f617e0aedfc5767f477b150b36f98490fa49f8ed0a39556fd",
+          "size": 6244152,
+          "source": {
+            "path": "languages/french/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
+        }
+      ]
     },
     "german": {
       "aliases": [
@@ -377,9 +841,9 @@
           "path": "onnx/german/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "7f032e4df0db3a02e24871dfa496e2b7ffa095dd98640bfcf12c04b8671ac60e",
-          "size": 24362,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/bundle.json?download=true"
+          "sha256": "2dae04f3cd0aa0df58a8debe59ec3dab06291424bd6e853bb9553f0dd2d4e9c1",
+          "size": 25443,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
@@ -387,9 +851,9 @@
           "path": "onnx/german/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "389079b9c67cd17ff1c565d53bc695df390b4ca8abf2300947e659585edd9d2a",
-          "size": 59837,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/tokenizer.model?download=true"
+          "sha256": "b3d6fb751a0bbc0b18df78687a03c11e4f2fbb0fa4b8f85e83064cd9d80ee34b",
+          "size": 60347,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
@@ -397,19 +861,9 @@
           "path": "onnx/german/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "8c866aec4bcd5f0e6ca788f4b24eacba799b02262905e9f5d6f967409872f8df",
+          "sha256": "6f0a678f8584bceb9b872d108a2466587575a834076edefd3d912ef884fa5e9e",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/german/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "368c05f4b2752a9624ae380fffa065ba46db261ee8fac6019994c6a78c307f6c",
-          "size": 302742149,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
@@ -417,9 +871,9 @@
           "path": "onnx/german/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "3d5e9cd303ecd26fc75b91e2766bce6de3d274d397d3ee9a392f6299366681ef",
+          "sha256": "6f1854a443dafd96773263a420b9dc140083c4ed75d6c55e541c4ab69b7b1790",
           "size": 76341079,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/flow_lm_main_int8.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
@@ -427,19 +881,9 @@
           "path": "onnx/german/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "3b6dceddb6ea594f25d871d5466112b1c7a18bad0ef43b967a7a857b518143a1",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "2b0eb8381c49672ac1050c50221db02033b5dc6c346ab45c67bd05344257f06c",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "c350343db74b4f154e3b6ef6e279b25ffd47ca7bf84e129aa1f281c892853644",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
@@ -447,39 +891,9 @@
           "path": "onnx/german/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "e068e4b2a30e721a48171f15f09bdc082ad9f531434e9e2bcee2b2cd4e3e77f6",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "3fe868810d66fa0c26bb3ae0d5ee65cae83028c0fe83398bcf3d96478f68083b",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/german/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "71a00b2c6270af5f99389609bcd3d4682bf692fccb8f0ff9b21c3d2e473a204b",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "d11af63a34c01eaa967c4de6fd7804e1446c56d29e9bd6dd58ec908979ffa598",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/mimi_encoder_int8.onnx?download=true"
+          "sha256": "75458731e13c273c240f53237c91921a1094a0fe633608cd6f7d6ba5455630ca",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
@@ -487,19 +901,9 @@
           "path": "onnx/german/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "a004c74047bc1c4208f6ca150c6337fb541ab03e154493f456d43baa0fd469f1",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "de27b06fcd3901d50fdd95d669ba7a59e8311e4dba4120635eca3f3a898871b7",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german/text_conditioner_int8.onnx?download=true"
+          "sha256": "c08be1fe8afc6111282d9b5f5dc2d28f9ff7499036e43257139c1e17b26870bd",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/german/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
@@ -513,7 +917,7 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
+        "supports_voice_cloning": false,
         "upstream_bundle_dir": "onnx/german"
       },
       "model_recommended_frames_after_eos": null,
@@ -529,204 +933,177 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": true,
-      "sample_rate": 24000
-    },
-    "german_24l": {
-      "aliases": [
-        "de_24l"
-      ],
-      "artifacts": [
+      "sample_rate": 24000,
+      "voice_states": [
         {
-          "filename": "bundle.json",
-          "format": "json",
-          "path": "onnx/german_24l/bundle.json",
-          "quality": null,
-          "role": "bundle_metadata",
-          "sha256": "505ba8dcbe57cf1a094dbfd59a40b6cc6883e3e20d3ddf5c41fbd946ab74da5d",
-          "size": 42238,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/bundle.json?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "e34da39d613abe74a8a255426c816738372f085a83604c0c441845d7ae6c8192",
+          "size": 6244152,
+          "source": {
+            "path": "languages/german/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "tokenizer.model",
-          "format": "model",
-          "path": "onnx/german_24l/tokenizer.model",
-          "quality": null,
-          "role": "tokenizer",
-          "sha256": "389079b9c67cd17ff1c565d53bc695df390b4ca8abf2300947e659585edd9d2a",
-          "size": 59837,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/tokenizer.model?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "0df5e6ab44f1adccd6717ddac4444a8a82e25bb9b2ef98c73aa20fd033cf87cb",
+          "size": 7178040,
+          "source": {
+            "path": "languages/german/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "bos_before_voice.npy",
-          "format": "npy",
-          "path": "onnx/german_24l/bos_before_voice.npy",
-          "quality": null,
-          "role": "bos_conditioning",
-          "sha256": "51c947a558eb09aadb7b5e0b6e18f1246d257af44b943bbac1b75decb718d67c",
-          "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/bos_before_voice.npy?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "193030388c5b3046f711926ab42181a414b775e99477119e9503d0e59ad4b334",
+          "size": 6244152,
+          "source": {
+            "path": "languages/german/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "7ee0cf9bdae48a1804e93cf12c44895c916a4198f44d64ad998eba594a080fd7",
-          "size": 1210441908,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/flow_lm_main.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "73cddc2c86df453d4a0d8be05814a9e9d8c050be03cf2ce8bd9df0624c4c8a57",
+          "size": 6932280,
+          "source": {
+            "path": "languages/german/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/flow_lm_main_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_main",
-          "sha256": "3d9661a01a08619e612e00ae2f12232390171c6436750448e35ed754c72c1d68",
-          "size": 305144125,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/flow_lm_main_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "b77367001a30d0862e83741f19ba9263870d882310e19a0cac3ba8befe406b04",
+          "size": 6440760,
+          "source": {
+            "path": "languages/german/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/flow_lm_flow.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_flow",
-          "sha256": "3b6dceddb6ea594f25d871d5466112b1c7a18bad0ef43b967a7a857b518143a1",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/flow_lm_flow.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "c6ed2465f41a015d78c4dee4be1d4a517e25db3cb43e944e27f984e70006822f",
+          "size": 6145848,
+          "source": {
+            "path": "languages/german/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "2b0eb8381c49672ac1050c50221db02033b5dc6c346ab45c67bd05344257f06c",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/flow_lm_flow_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "edc98158f39c0dfb73d5e461289dcb163b47f2350dbaead5032263d73cd28c2b",
+          "size": 6096696,
+          "source": {
+            "path": "languages/german/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "mimi_decoder.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/mimi_decoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_decoder",
-          "sha256": "e068e4b2a30e721a48171f15f09bdc082ad9f531434e9e2bcee2b2cd4e3e77f6",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "3fe868810d66fa0c26bb3ae0d5ee65cae83028c0fe83398bcf3d96478f68083b",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "7367f8af75d7fd12434aab754547b3d67b3513c80507c1573ba8822e5ac0b7f7",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "9c235c292b5e89ac0c28fb1f024ea2083c71f888328985e7bb5daa46182a95c3",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/mimi_encoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/text_conditioner.onnx",
-          "quality": "fp32",
-          "role": "text_conditioner",
-          "sha256": "e9e939c3da9b8268b60675cadae93318685e3c8d16e1f3713b708b5ed16885d7",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/german_24l/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "e1e93583d26d131599465dbc88657c7e5b349f66b24bd5a96b3dbe88a64b8c38",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/german_24l/text_conditioner_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "german",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "1919d2fed89aa8f894753569fe15079f20abc4c9859ed9da889c8b282b244449",
+          "size": 6244152,
+          "source": {
+            "path": "languages/german/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         }
-      ],
-      "bundle_schema": 2,
-      "id": "german_24l",
-      "language": "de",
-      "layers": 24,
-      "max_token_per_chunk": 50,
-      "metadata": {
-        "conditioning_dim": 1024,
-        "frame_rate": 12.5,
-        "latent_dim": 32,
-        "predefined_voice_states_bundled": false,
-        "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/german_24l"
-      },
-      "model_recommended_frames_after_eos": null,
-      "pad_with_spaces_for_short_inputs": false,
-      "predefined_voice_names": [
-        "alba",
-        "azelma",
-        "cosette",
-        "eponine",
-        "fantine",
-        "javert",
-        "jean",
-        "marius"
-      ],
-      "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
-        "int8": {
-          "flow_lm_flow": "int8",
-          "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        }
-      },
-      "remove_semicolons": true,
-      "sample_rate": 24000
+      ]
     },
     "italian": {
       "aliases": [
@@ -740,9 +1117,9 @@
           "path": "onnx/italian/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "c779c25fd836c9b85a3fc570474774777176757bd6bec0b5bffbbe599644a9f9",
-          "size": 24365,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/bundle.json?download=true"
+          "sha256": "4d3f7cfd3b193362314c759bd4ce1bab061f1e3fbee6114f3abf638a1a7f37a1",
+          "size": 25446,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
@@ -750,9 +1127,9 @@
           "path": "onnx/italian/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "6583b974a11b90e14d8a4c8e9c43f06c3861b9ede6e5023a4c27ab5a3a7d4c39",
-          "size": 60078,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/tokenizer.model?download=true"
+          "sha256": "1ef32ed65d0264239fb9d9ecb36a089a637f6e6c5c5a1a8e7df37ce486ec21da",
+          "size": 60905,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
@@ -760,19 +1137,9 @@
           "path": "onnx/italian/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "212357ca66b450e7dc2ae6cb11f1efd08b49c59e25196a6979c37962fef6cd82",
+          "sha256": "b2d655de50f0db070a868c3a2255249f9bc8a20870d3e4ae10986685ac0fee83",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "43e83dd16d52b5e8024843b05a6a9679189c06b2242413083d54c7f4f39898d7",
-          "size": 302742149,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
@@ -780,9 +1147,9 @@
           "path": "onnx/italian/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "f43ce4d823471095a7bd6d9dcfcceb46145ea96b0f2b85b7d668f15816965055",
+          "sha256": "e30718f322128d550ebf38ca4c808c93d068e5bcb92f1158673f13136e599fd1",
           "size": 76341079,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/flow_lm_main_int8.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
@@ -790,19 +1157,9 @@
           "path": "onnx/italian/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "3646665d2b64f829d30bb8e6bdcf71802ee16dee8ae9af1ee460510eb8d9898f",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "21b2bec2f9ae4323fc545a0c7ffb274bdfa925a699fd304ed03aba53e4ca9129",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "03c282ade091dc4980da296b064319da4f00f09a0fee102b0ddd31fd885b0e62",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
@@ -810,39 +1167,9 @@
           "path": "onnx/italian/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "f474670d1494cd8ed43b610c68c90203a01211fac50086ae2aaf3d691af4efbb",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "f120bc5cddca9514c511f128786f5d9e6e6893b067faae5e30f5b2bd5643aa03",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "8936e1f95baedb898941fc7a259d7ab8c031aeaf6d3746ecac3cf7b280a9adda",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "9877964347896de548463c14b2b66f6eee1962879942f37363363994070b2897",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/mimi_encoder_int8.onnx?download=true"
+          "sha256": "f8838aa788856a18291783297125fbc4097dcd9221a3d213e721b9f974c669df",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
@@ -850,19 +1177,9 @@
           "path": "onnx/italian/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "692369f5ac340006fa44252155da77fe6c8a60a859848297777e0caea534068e",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "5cbccc5923b4b0ee4feba09fafe6cef2730ec2c4ee5e60e2ff7fe796021dd575",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian/text_conditioner_int8.onnx?download=true"
+          "sha256": "6e8d970dbfc7a1e63e3ead7db3471ba190654ba299298ab7210bd290dc97d106",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/italian/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
@@ -876,7 +1193,7 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
+        "supports_voice_cloning": false,
         "upstream_bundle_dir": "onnx/italian"
       },
       "model_recommended_frames_after_eos": null,
@@ -892,204 +1209,177 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": false,
-      "sample_rate": 24000
-    },
-    "italian_24l": {
-      "aliases": [
-        "it_24l"
-      ],
-      "artifacts": [
+      "sample_rate": 24000,
+      "voice_states": [
         {
-          "filename": "bundle.json",
-          "format": "json",
-          "path": "onnx/italian_24l/bundle.json",
-          "quality": null,
-          "role": "bundle_metadata",
-          "sha256": "4b7fd6f191cd1f48a8459833a390a1e2ad59bc284fa11e518bcdb64f36fb95d1",
-          "size": 42241,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/bundle.json?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "259cc88884106f291c7bbff3139da1cc55bd1cdf57e7c988dcbd35818b35e105",
+          "size": 6244152,
+          "source": {
+            "path": "languages/italian/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "tokenizer.model",
-          "format": "model",
-          "path": "onnx/italian_24l/tokenizer.model",
-          "quality": null,
-          "role": "tokenizer",
-          "sha256": "6583b974a11b90e14d8a4c8e9c43f06c3861b9ede6e5023a4c27ab5a3a7d4c39",
-          "size": 60078,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/tokenizer.model?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "8a1e0b615b9761f2665d4af6f9f8c5677d8527b15d7dc20829fa50157dac5fbe",
+          "size": 7178040,
+          "source": {
+            "path": "languages/italian/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "bos_before_voice.npy",
-          "format": "npy",
-          "path": "onnx/italian_24l/bos_before_voice.npy",
-          "quality": null,
-          "role": "bos_conditioning",
-          "sha256": "deced13188657a3543766500639e33271fd368b0f324bded9f9e615d42a23407",
-          "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/bos_before_voice.npy?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "5e5000174fd46e5c84fbe9b72cd26313642519c29d46ff5e7b6f3ff3afd30942",
+          "size": 6244152,
+          "source": {
+            "path": "languages/italian/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "e213ce648733d0d2756b6567c9fb02ef5932a82e88b255ee7a1067eb4e783360",
-          "size": 1210441908,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/flow_lm_main.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "c199f2a04f4c101ebe573b7c978c47cdf2c8c626a5539cb73fda6c5a8b385a8f",
+          "size": 6932280,
+          "source": {
+            "path": "languages/italian/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/flow_lm_main_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_main",
-          "sha256": "8c7b0dc076e6bed28d88fa7ca20e74e63418e9e7ad21b86d2558e48211c811d4",
-          "size": 305144125,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/flow_lm_main_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "f7d900d34f3d4709ea3138d74a5d31956a0d78f7395b9fe1e758d754402622ed",
+          "size": 6440760,
+          "source": {
+            "path": "languages/italian/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/flow_lm_flow.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_flow",
-          "sha256": "3646665d2b64f829d30bb8e6bdcf71802ee16dee8ae9af1ee460510eb8d9898f",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/flow_lm_flow.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "9e2bfcc88a8c7b3b364b955376cecf1ddffdfd3c9974aa318bcd817343c9b521",
+          "size": 6145848,
+          "source": {
+            "path": "languages/italian/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "21b2bec2f9ae4323fc545a0c7ffb274bdfa925a699fd304ed03aba53e4ca9129",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/flow_lm_flow_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "ffd5f2ea6323967270be8ab625b719bac3244f954e75e45d7f3dde49703bc7b6",
+          "size": 6096696,
+          "source": {
+            "path": "languages/italian/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "mimi_decoder.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/mimi_decoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_decoder",
-          "sha256": "f474670d1494cd8ed43b610c68c90203a01211fac50086ae2aaf3d691af4efbb",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "f120bc5cddca9514c511f128786f5d9e6e6893b067faae5e30f5b2bd5643aa03",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "1f436e797ffd8147a1435aae3cf5fc5f17a3fa0bfd7b47438143a2682ba91208",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "9f45bdf936a6d5ae508e2d012ef863b8bd6dc67a938ed1a2d41d22def426ed0d",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/mimi_encoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/text_conditioner.onnx",
-          "quality": "fp32",
-          "role": "text_conditioner",
-          "sha256": "00ff8327e832c8e46a4562cef886b53977c76c1e09bb4448c4a879689bced83d",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/italian_24l/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "e3113c92b9e8344ca22f523cc36effdb685598b607a100f5b5f4cbd765462fe3",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/italian_24l/text_conditioner_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "italian",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "f0ff88d23b2afb0f6ecb8f028b1c616a71295531a867746eb5a39561520b1cd9",
+          "size": 6244152,
+          "source": {
+            "path": "languages/italian/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         }
-      ],
-      "bundle_schema": 2,
-      "id": "italian_24l",
-      "language": "it",
-      "layers": 24,
-      "max_token_per_chunk": 50,
-      "metadata": {
-        "conditioning_dim": 1024,
-        "frame_rate": 12.5,
-        "latent_dim": 32,
-        "predefined_voice_states_bundled": false,
-        "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/italian_24l"
-      },
-      "model_recommended_frames_after_eos": null,
-      "pad_with_spaces_for_short_inputs": false,
-      "predefined_voice_names": [
-        "alba",
-        "azelma",
-        "cosette",
-        "eponine",
-        "fantine",
-        "javert",
-        "jean",
-        "marius"
-      ],
-      "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
-        "int8": {
-          "flow_lm_flow": "int8",
-          "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        }
-      },
-      "remove_semicolons": false,
-      "sample_rate": 24000
+      ]
     },
     "portuguese": {
       "aliases": [
@@ -1103,9 +1393,9 @@
           "path": "onnx/portuguese/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "389ab9d942f044a6a71d04e86ba89b100dee21ed91ca9d099b19ac45b122d242",
-          "size": 24371,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/bundle.json?download=true"
+          "sha256": "3d66dfa1d5e96f0684d4d89e98c18b5ad821ac4245046284d6f4ab4ff86d05fa",
+          "size": 25452,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
@@ -1113,9 +1403,9 @@
           "path": "onnx/portuguese/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "3aa51309c55f114771c156aaeb86f6fc325991364aa3c38af74aecf1cbd0fade",
-          "size": 60995,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/tokenizer.model?download=true"
+          "sha256": "fe9db388dc987c8a26bb88789d2f20989e68e00d8534442a141ecccec21cedba",
+          "size": 61351,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
@@ -1123,19 +1413,9 @@
           "path": "onnx/portuguese/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "9396378d581d63554cc30f2861e5d5b825650ff3dd3594a9ddc73d18df0973f1",
+          "sha256": "128db9146200a2d6deb346259cc35d86a952c11b5c5c8cac1687c9595fb4d777",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "56c3d0c3658358fc5fcc229d8f797b9773898765292bfbad2d5becfa2d981a3c",
-          "size": 302742149,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
@@ -1143,9 +1423,9 @@
           "path": "onnx/portuguese/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "119e5ce926cadc273508565143c86a7a9cd86450fa99cad6a37a79ba50f9db02",
+          "sha256": "a3e04c7aeb7bb15897c22280be70d96d297dcc3d0a291fa2b3d164e1f6336978",
           "size": 76341079,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/flow_lm_main_int8.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
@@ -1153,19 +1433,9 @@
           "path": "onnx/portuguese/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "41134866b54ac5d64dda6482a423b09158790f262880286643bdfa3c3929cfd0",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "53c50fc75f892687920c316513715bfbefbdb3b7642786e287c7971df53edb26",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "9984cb4a888e332932f49a1abef7989ee31fb39b3256e8ff09a9cc1865cd4cda",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
@@ -1173,39 +1443,9 @@
           "path": "onnx/portuguese/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "e396510a578a817735107c13503e51ca5078ab7ae72a6d9426e33557d4fd3cf9",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "691f89f074585c828914cecd5396e30e0e2a14dbfa4890bd1b5806d303daeb4e",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "189d737f150a3d72be0818235c2b42f921cb1ad39107d11bb2e7f605fbdc7bc5",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "37029c2653a2360e56dfe71140e4561104dd7e5410415156934d0ad4d153399d",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/mimi_encoder_int8.onnx?download=true"
+          "sha256": "1c1bbaa1ff8428f0fbe384a70a3da4540acdb2914b365197c1548a2080aa47a0",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
@@ -1213,19 +1453,9 @@
           "path": "onnx/portuguese/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "693523a9b8e8853a7130676fd0e8189939255411700f0207664715226a26c409",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "0e046165bd63f24f9f1a0256bc2ba5f5ace1c9e26a51546ec218edea73834a3f",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese/text_conditioner_int8.onnx?download=true"
+          "sha256": "eb559030c37ad935c5b5f025d61928598790a1254e059a2c794d475786a88d24",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/portuguese/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
@@ -1239,7 +1469,7 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
+        "supports_voice_cloning": false,
         "upstream_bundle_dir": "onnx/portuguese"
       },
       "model_recommended_frames_after_eos": null,
@@ -1255,204 +1485,177 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": false,
-      "sample_rate": 24000
-    },
-    "portuguese_24l": {
-      "aliases": [
-        "pt_24l"
-      ],
-      "artifacts": [
+      "sample_rate": 24000,
+      "voice_states": [
         {
-          "filename": "bundle.json",
-          "format": "json",
-          "path": "onnx/portuguese_24l/bundle.json",
-          "quality": null,
-          "role": "bundle_metadata",
-          "sha256": "5bf5cf4b75d1848dd13c863d92d6c3a6e4521aac2799dab8f1162a1944e337b8",
-          "size": 42247,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/bundle.json?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "494d52b7f3b91ed4ff3dec90b44a7f985194485cf5c46cf903867ae8fdc6d2aa",
+          "size": 6244152,
+          "source": {
+            "path": "languages/portuguese/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "tokenizer.model",
-          "format": "model",
-          "path": "onnx/portuguese_24l/tokenizer.model",
-          "quality": null,
-          "role": "tokenizer",
-          "sha256": "3aa51309c55f114771c156aaeb86f6fc325991364aa3c38af74aecf1cbd0fade",
-          "size": 60995,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/tokenizer.model?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "8b26e719afe49fda3c6b1a23aa1e11e1c842c466ec83f83df016df2f12155270",
+          "size": 7178040,
+          "source": {
+            "path": "languages/portuguese/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "bos_before_voice.npy",
-          "format": "npy",
-          "path": "onnx/portuguese_24l/bos_before_voice.npy",
-          "quality": null,
-          "role": "bos_conditioning",
-          "sha256": "449db3e61656aad9eaecbe1dd0a1f654db3842cd36ae8550df4602b95f56644a",
-          "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/bos_before_voice.npy?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "16e51cd604da0e426ac417efe38e853f0d10caa31f6c1f0e94e1c58f302be98d",
+          "size": 6244152,
+          "source": {
+            "path": "languages/portuguese/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "831fb01efdcd3e026dcd17ba300e7db4b984cfc91ceab8627565a9db974e9e29",
-          "size": 1210441908,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/flow_lm_main.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "bf074c83a0741555e28abd3a6ad7fb195a90bdeae1d18b4f414ac43077cf46bc",
+          "size": 6932280,
+          "source": {
+            "path": "languages/portuguese/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/flow_lm_main_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_main",
-          "sha256": "6706505e9a576981087d05c98b3499c3ea7fc0209af556edf52fe0569273bb84",
-          "size": 305144125,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/flow_lm_main_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "0934eabaa5fa5fe12535614c136bf4d073d4fe1085124495b4866011a02b4a11",
+          "size": 6440760,
+          "source": {
+            "path": "languages/portuguese/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/flow_lm_flow.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_flow",
-          "sha256": "41134866b54ac5d64dda6482a423b09158790f262880286643bdfa3c3929cfd0",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/flow_lm_flow.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "1c8cb25be8928811ab7632a0a915f88ef52d05447352ac5d9fee679b62715224",
+          "size": 6145848,
+          "source": {
+            "path": "languages/portuguese/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "53c50fc75f892687920c316513715bfbefbdb3b7642786e287c7971df53edb26",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/flow_lm_flow_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "9ee74e7ec6b7b41c4d4b143817c8270aeccfd959187045456eea677aced507d7",
+          "size": 6096696,
+          "source": {
+            "path": "languages/portuguese/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "mimi_decoder.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/mimi_decoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_decoder",
-          "sha256": "e396510a578a817735107c13503e51ca5078ab7ae72a6d9426e33557d4fd3cf9",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "691f89f074585c828914cecd5396e30e0e2a14dbfa4890bd1b5806d303daeb4e",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "55621c0227fe6944002437e278b02cb5a5744f3606bd14ea26b6fbcf3d1cb4c6",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "8a63c79d5233653d523bdc610ddc53d6335e5c98443f08632e26430633f17cf6",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/mimi_encoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/text_conditioner.onnx",
-          "quality": "fp32",
-          "role": "text_conditioner",
-          "sha256": "e6aa04d1905bb8fe39366490bb2f60e47f7c5993e7a9de7963d2473f8b48222d",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/portuguese_24l/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "54b8eae9916d7213ac39fb13921c0d0c6de57a145d2236bfe840ea5ee47507dc",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/portuguese_24l/text_conditioner_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "portuguese",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "9f6cc305d08f6652aa15ff0ac17c216bcd17a3fe50432afc0bcab6cd4573cbdd",
+          "size": 6244152,
+          "source": {
+            "path": "languages/portuguese/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         }
-      ],
-      "bundle_schema": 2,
-      "id": "portuguese_24l",
-      "language": "pt",
-      "layers": 24,
-      "max_token_per_chunk": 50,
-      "metadata": {
-        "conditioning_dim": 1024,
-        "frame_rate": 12.5,
-        "latent_dim": 32,
-        "predefined_voice_states_bundled": false,
-        "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/portuguese_24l"
-      },
-      "model_recommended_frames_after_eos": null,
-      "pad_with_spaces_for_short_inputs": false,
-      "predefined_voice_names": [
-        "alba",
-        "azelma",
-        "cosette",
-        "eponine",
-        "fantine",
-        "javert",
-        "jean",
-        "marius"
-      ],
-      "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
-        "int8": {
-          "flow_lm_flow": "int8",
-          "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        }
-      },
-      "remove_semicolons": false,
-      "sample_rate": 24000
+      ]
     },
     "spanish": {
       "aliases": [
@@ -1466,9 +1669,9 @@
           "path": "onnx/spanish/bundle.json",
           "quality": null,
           "role": "bundle_metadata",
-          "sha256": "c9f18b5fc326c2a99f645588b79ef27ef3c9c6c3066f8df73bccb7f7c1f855b3",
-          "size": 24365,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/bundle.json?download=true"
+          "sha256": "309b711f81d58cb3e977f7ff988070af497b91b25025653b6a0e8f586d2ab6f7",
+          "size": 25446,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/bundle.json?download=true"
         },
         {
           "filename": "tokenizer.model",
@@ -1476,9 +1679,9 @@
           "path": "onnx/spanish/tokenizer.model",
           "quality": null,
           "role": "tokenizer",
-          "sha256": "aac2b96478e3e3068712bd5c45dc196f84b7341ea72587c33a2094957f0c1b0c",
-          "size": 60895,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/tokenizer.model?download=true"
+          "sha256": "9714c8ce180d8147ab4c1406cd759619828f95d7000c87c41dc9ccec527a3e89",
+          "size": 61063,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/tokenizer.model?download=true"
         },
         {
           "filename": "bos_before_voice.npy",
@@ -1486,19 +1689,9 @@
           "path": "onnx/spanish/bos_before_voice.npy",
           "quality": null,
           "role": "bos_conditioning",
-          "sha256": "2c77a716ac206316d6656bdb4cf09e8a2fc9fa7a7f6cde4cceadc3fd7bb1d2a1",
+          "sha256": "961594efd70c2f33cf66bc8acafaa77ab275b8818db8382e4761bb23df166f6e",
           "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/bos_before_voice.npy?download=true"
-        },
-        {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "45c1a49d6c8b6ef89a90bcc3c7e0070e5c0249f56650b9e7241f7867f6336083",
-          "size": 302742149,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/flow_lm_main.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/bos_before_voice.npy?download=true"
         },
         {
           "filename": "flow_lm_main_int8.onnx",
@@ -1506,9 +1699,9 @@
           "path": "onnx/spanish/flow_lm_main_int8.onnx",
           "quality": "int8",
           "role": "flow_lm_main",
-          "sha256": "9b020318976e0437bcc78ad0f4a49bf1de6e6e2193c6b0380398038601f9a270",
+          "sha256": "6ac12c7e93729bf63262c4c687cc8f475f7218ab41121575bb92a316f77e84c0",
           "size": 76341079,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/flow_lm_main_int8.onnx?download=true"
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/flow_lm_main_int8.onnx?download=true"
         },
         {
           "filename": "flow_lm_flow.onnx",
@@ -1516,19 +1709,9 @@
           "path": "onnx/spanish/flow_lm_flow.onnx",
           "quality": "fp32",
           "role": "flow_lm_flow",
-          "sha256": "2f6300c6a07ee637213c142505ade9af5b257035fef0dd2561bcdbb022d68842",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/flow_lm_flow.onnx?download=true"
-        },
-        {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "4cc630a8fc1d28e3b432349e492f5f81696aab88b1067b5282b15427fde19efe",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/flow_lm_flow_int8.onnx?download=true"
+          "sha256": "aa69c2e32b709f199ae24d6d3baf7ab000d8365e22d6cd658835b8ce63456fb0",
+          "size": 39097094,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/flow_lm_flow.onnx?download=true"
         },
         {
           "filename": "mimi_decoder.onnx",
@@ -1536,39 +1719,9 @@
           "path": "onnx/spanish/mimi_decoder.onnx",
           "quality": "fp32",
           "role": "mimi_decoder",
-          "sha256": "ee9684cd12e6bf6b466515da47742e6016335a20ad5cb57e2946bbf4ff669ec2",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "309efd11b65c58cd176e554d09241f3e2c9aaabd8cbf74b8f01bdd3ec8f7d8e5",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "6702fb117c58ff1f486f0b5153cafa41bca3811f08c560cc857ba445dd98a614",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "c2d5b57c7acb7c4c0852f4e83d22b794e8a8b12377d0e3f87b69197b7a425afb",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/mimi_encoder_int8.onnx?download=true"
+          "sha256": "c5b9175451def9c306a7e0fbffacc1671af0e2adf1f4080d11fa9020b9c03c86",
+          "size": 41471925,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/mimi_decoder.onnx?download=true"
         },
         {
           "filename": "text_conditioner.onnx",
@@ -1576,19 +1729,9 @@
           "path": "onnx/spanish/text_conditioner.onnx",
           "quality": "fp32",
           "role": "text_conditioner",
-          "sha256": "836ad5231fffe6d8fd23c8340d6d91676f466cd35057afd06b7db6ab69baae11",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "d6b0f7600ded387b6289d2034d937765fb2a9ca63745d83ec98144efc4eea3bd",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish/text_conditioner_int8.onnx?download=true"
+          "sha256": "536bf4edd3990a643abb9d7a9ec6e072ff53dde8bc2e4d157e7e9d8b4b82cb8f",
+          "size": 16388343,
+          "url": "https://huggingface.co/theoracleguy/pocket-tts-onnx-v2/resolve/0c029662c84b23f8c61496528a9379884984670f/onnx/spanish/text_conditioner.onnx?download=true"
         }
       ],
       "bundle_schema": 2,
@@ -1602,7 +1745,7 @@
         "latent_dim": 32,
         "predefined_voice_states_bundled": false,
         "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
+        "supports_voice_cloning": false,
         "upstream_bundle_dir": "onnx/spanish"
       },
       "model_recommended_frames_after_eos": null,
@@ -1618,216 +1761,189 @@
         "marius"
       ],
       "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
         "int8": {
-          "flow_lm_flow": "int8",
+          "flow_lm_flow": "fp32",
           "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
+          "mimi_decoder": "fp32",
           "text_conditioner": "fp32"
         }
       },
       "remove_semicolons": false,
-      "sample_rate": 24000
-    },
-    "spanish_24l": {
-      "aliases": [
-        "es_24l"
-      ],
-      "artifacts": [
+      "sample_rate": 24000,
+      "voice_states": [
         {
-          "filename": "bundle.json",
-          "format": "json",
-          "path": "onnx/spanish_24l/bundle.json",
-          "quality": null,
-          "role": "bundle_metadata",
-          "sha256": "f556e75ddf5b2c3cde615aeb55625af97238cb55c90bf8a6fd9a03422c5048aa",
-          "size": 42241,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/bundle.json?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "alba",
+          "resolver": "huggingface_hub",
+          "sha256": "3054baa9d54a47667ff333a95f4d3ed9dc7d31ada1fe99cee334d2bb6f1a5029",
+          "size": 6244152,
+          "source": {
+            "path": "languages/spanish/embeddings/alba.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "tokenizer.model",
-          "format": "model",
-          "path": "onnx/spanish_24l/tokenizer.model",
-          "quality": null,
-          "role": "tokenizer",
-          "sha256": "aac2b96478e3e3068712bd5c45dc196f84b7341ea72587c33a2094957f0c1b0c",
-          "size": 60895,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/tokenizer.model?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "azelma",
+          "resolver": "huggingface_hub",
+          "sha256": "acd979cb34fc704a50c57abb222adca6cd99e524e1385e8ebe4b3ad607efd5cd",
+          "size": 7178040,
+          "source": {
+            "path": "languages/spanish/embeddings/azelma.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "bos_before_voice.npy",
-          "format": "npy",
-          "path": "onnx/spanish_24l/bos_before_voice.npy",
-          "quality": null,
-          "role": "bos_conditioning",
-          "sha256": "74e3cf820cb0fb0688e941215229028f300c7dbd8a4b6b3348b9f1cb6b57d370",
-          "size": 4224,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/bos_before_voice.npy?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "cosette",
+          "resolver": "huggingface_hub",
+          "sha256": "fa18b3a0d9b99dab8f978cb9dc29001b498062da3a4bb863bd92bd867ca4eb13",
+          "size": 6244152,
+          "source": {
+            "path": "languages/spanish/embeddings/cosette.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/flow_lm_main.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_main",
-          "sha256": "6392d64574aa539f0f1a5cdb0fdbec0f8d71f5d447622e21dc627c1d26881b63",
-          "size": 1210441908,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/flow_lm_main.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "eponine",
+          "resolver": "huggingface_hub",
+          "sha256": "be444e3b6fb51e70d8cb8df09c8e3905e3f3c1006fb139532f2b67d1bbc5774c",
+          "size": 6932280,
+          "source": {
+            "path": "languages/spanish/embeddings/eponine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_main_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/flow_lm_main_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_main",
-          "sha256": "a37cc7c0ad34b0d79d8600dea55284b98564dce95c8a2761468a4db7be4b73f7",
-          "size": 305144125,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/flow_lm_main_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "fantine",
+          "resolver": "huggingface_hub",
+          "sha256": "3156e3afa0457d0ab3f7440b9eb59bc3c41b19392652e6dca402367e2a7b6f79",
+          "size": 6440760,
+          "source": {
+            "path": "languages/spanish/embeddings/fantine.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/flow_lm_flow.onnx",
-          "quality": "fp32",
-          "role": "flow_lm_flow",
-          "sha256": "2f6300c6a07ee637213c142505ade9af5b257035fef0dd2561bcdbb022d68842",
-          "size": 39097095,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/flow_lm_flow.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "javert",
+          "resolver": "huggingface_hub",
+          "sha256": "0022eeb8632f0124df59701fcf76e394f1f50c83a5926044264639a46869fb2f",
+          "size": 6145848,
+          "source": {
+            "path": "languages/spanish/embeddings/javert.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "flow_lm_flow_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/flow_lm_flow_int8.onnx",
-          "quality": "int8",
-          "role": "flow_lm_flow",
-          "sha256": "4cc630a8fc1d28e3b432349e492f5f81696aab88b1067b5282b15427fde19efe",
-          "size": 9962530,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/flow_lm_flow_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "jean",
+          "resolver": "huggingface_hub",
+          "sha256": "c270fba24d7e5db822b90fe48a3f726fdd5addad6c76a48d7b0d83a8b21a2775",
+          "size": 6096696,
+          "source": {
+            "path": "languages/spanish/embeddings/jean.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         },
         {
-          "filename": "mimi_decoder.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/mimi_decoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_decoder",
-          "sha256": "ee9684cd12e6bf6b466515da47742e6016335a20ad5cb57e2946bbf4ff669ec2",
-          "size": 41471926,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/mimi_decoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_decoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/mimi_decoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_decoder",
-          "sha256": "309efd11b65c58cd176e554d09241f3e2c9aaabd8cbf74b8f01bdd3ec8f7d8e5",
-          "size": 22684077,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/mimi_decoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/mimi_encoder.onnx",
-          "quality": "fp32",
-          "role": "mimi_encoder",
-          "sha256": "7dc26cedb4d5a02f366062ff0cddd3fc39e8b85b1354b6bd5fc081ac095b7ba0",
-          "size": 39768446,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/mimi_encoder.onnx?download=true"
-        },
-        {
-          "filename": "mimi_encoder_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/mimi_encoder_int8.onnx",
-          "quality": "int8",
-          "role": "mimi_encoder",
-          "sha256": "146aaa643a59361c5ced78fdc4c34cfcfbcb59d7f3debddbb8ec0e50439cd59d",
-          "size": 20779616,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/mimi_encoder_int8.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/text_conditioner.onnx",
-          "quality": "fp32",
-          "role": "text_conditioner",
-          "sha256": "96a0e96e1f0a37569cdd6b791288a5212ec806d119511b235bd53dc9d2d85389",
-          "size": 16388344,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/text_conditioner.onnx?download=true"
-        },
-        {
-          "filename": "text_conditioner_int8.onnx",
-          "format": "onnx",
-          "path": "onnx/spanish_24l/text_conditioner_int8.onnx",
-          "quality": "int8",
-          "role": "text_conditioner",
-          "sha256": "e1892e08e6cd6c71a4ff815b934b72cbf19ae72d811d20c1fd0df3c53096ead2",
-          "size": 16388384,
-          "url": "https://huggingface.co/KevinAHM/pocket-tts-onnx/resolve/58a6d00cf13d239b6748cb0769f35c580a8f606c/onnx/spanish_24l/text_conditioner_int8.onnx?download=true"
+          "access": {
+            "distributable": false,
+            "gated": true,
+            "license": "cc-by-4.0"
+          },
+          "compatible_bundle": "spanish",
+          "format": "safetensors",
+          "name": "marius",
+          "resolver": "huggingface_hub",
+          "sha256": "9f5efb293cb02ffe40e8ae8e54633a30c5cc00dd67081d0031d4358131c48b1e",
+          "size": 6244152,
+          "source": {
+            "path": "languages/spanish/embeddings/marius.safetensors",
+            "provider": "huggingface",
+            "repository": "kyutai/pocket-tts",
+            "revision": "3e82814a68665eec246ff649b14c71331f955c06"
+          },
+          "url": null
         }
-      ],
-      "bundle_schema": 2,
-      "id": "spanish_24l",
-      "language": "es",
-      "layers": 24,
-      "max_token_per_chunk": 50,
-      "metadata": {
-        "conditioning_dim": 1024,
-        "frame_rate": 12.5,
-        "latent_dim": 32,
-        "predefined_voice_states_bundled": false,
-        "samples_per_frame": 1920,
-        "supports_voice_cloning": true,
-        "upstream_bundle_dir": "onnx/spanish_24l"
-      },
-      "model_recommended_frames_after_eos": null,
-      "pad_with_spaces_for_short_inputs": false,
-      "predefined_voice_names": [
-        "alba",
-        "azelma",
-        "cosette",
-        "eponine",
-        "fantine",
-        "javert",
-        "jean",
-        "marius"
-      ],
-      "profiles": {
-        "fp32": {
-          "flow_lm_flow": "fp32",
-          "flow_lm_main": "fp32",
-          "mimi_decoder": "fp32",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        },
-        "int8": {
-          "flow_lm_flow": "int8",
-          "flow_lm_main": "int8",
-          "mimi_decoder": "int8",
-          "mimi_encoder": "fp32",
-          "text_conditioner": "fp32"
-        }
-      },
-      "remove_semicolons": false,
-      "sample_rate": 24000
+      ]
     }
   },
   "kind": "pocket-onnx-bundle-catalog",
   "schema": 1,
   "source": {
-    "bundle_count": 10,
+    "bundle_count": 7,
     "bundle_root": "onnx",
     "license": "cc-by-4.0",
     "provider": "huggingface",
-    "repository": "KevinAHM/pocket-tts-onnx",
-    "requested_revision": "main",
-    "revision": "58a6d00cf13d239b6748cb0769f35c580a8f606c",
-    "snapshot_note": null
+    "repository": "theoracleguy/pocket-tts-onnx-v2",
+    "requested_revision": "0c029662c84b23f8c61496528a9379884984670f",
+    "revision": "0c029662c84b23f8c61496528a9379884984670f",
+    "snapshot_note": "Kyutai's CC BY 4.0 model use restrictions apply. Native voice states are separate, gated, non-redistributable references pinned per bundle."
   }
 }

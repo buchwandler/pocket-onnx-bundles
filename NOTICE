@@ -1,6 +1,19 @@
 pocket-onnx-bundles
 
-Repository-authored catalog metadata, schema, documentation, and CI configuration are MIT
-licensed. Pocket TTS model weights, tokenizers, bundle metadata, predefined voice states, names,
-and other upstream artifacts are not relicensed by this project. The catalog points to the
-upstream repositories using pinned artifact URLs so consumers can retain source provenance.
+Repository-authored catalog metadata, schema, documentation, and CI configuration are MIT licensed.
+This license does not apply to model weights, tokenizers, upstream bundle metadata, voice-state
+references, or other upstream artifacts.
+
+The active Pocket ONNX catalog references theoracleguy/pocket-tts-onnx-v2 at revision
+0c029662c84b23f8c61496528a9379884984670f. That repository reports CC BY 4.0 and identifies its
+models as Kyutai Pocket TTS exports. Kyutai's attribution and prohibited-use terms also apply as
+documented by the upstream model card. The source weights are identified as
+kyutai/pocket-tts-without-voice-cloning at revision
+a7056f505a4a8ca72d8b5fb1440071d6f1a35739. The ONNX exporter is identified as
+lomotron/pocket-tts-onnx-export at revision
+8f52199533098963fe1cbd90bed35bb20d871b5e.
+
+Predefined native voice-state references are separately sourced from kyutai/pocket-tts, gated,
+non-redistributable, and pinned per bundle in the catalog. Their presence in catalog metadata does
+not grant access or permission to redistribute them. Users must satisfy the upstream access and
+license terms. This notice records provenance and is not a legal determination.
