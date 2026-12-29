@@ -119,7 +119,7 @@ and repository integrity check reject unsafe identifiers and paths, ambiguous al
 required roles, unpinned URLs, duplicate role/quality pairs, incompatible profiles, invalid integrity
 metadata, incorrect source/count metadata, and active references to the retired v1 repository.
 
-The refresh workflow requires the compatible `onnxvoice[pocket]>=0.2.20,<0.3` release. Keep its
+The refresh workflow requires the compatible `onnxvoice[cpu,pocket]>=0.2.20,<0.3` release. Keep its
 scheduled trigger disabled until that OnnxVoice release has been published and verified. Then publish
 PocketSynth with its matching minimum dependency, publish and verify this catalog, and only then
 re-enable scheduled refresh.

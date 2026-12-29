@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install 'onnxvoice[pocket]>=0.2.20,<0.3'
+      - run: python -m pip install 'onnxvoice[cpu,pocket]>=0.2.20,<0.3'
       - run: python scripts/check_catalog_integrity.py
       - name: Require authorized Hugging Face read token
         env:
@@ -53,6 +53,8 @@ jobs:
           key: pocket-kokoro-${{ hashFiles('catalog/bundles.json') }}
           restore-keys: pocket-kokoro-
       - name: Verify every Kokoro state and synthesize one per Pocket bundle
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python scripts/check_kokoro_compatibility.py --catalog catalog/bundles.json --cache-dir ~/.cache/onnxvoice
       - name: Assert deterministic rebuild from the same snapshot
         env:

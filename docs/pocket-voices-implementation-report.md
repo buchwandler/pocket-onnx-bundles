@@ -2,14 +2,14 @@
 
 ## Status
 
-The additive Kokoro implementation and saved-selection normalization are present in the three worktrees below. This is implementation evidence, not release approval. No package or catalog was published, and the refresh schedule remains disabled until the compatible OnnxVoice release is available.
+No catalog has been published. Actions run #90 resolved the compatible OnnxVoice dependency and reached the Kokoro compatibility step, then failed because ONNX Runtime was not installed. The workflow now installs the CPU extra; the schedule remains disabled pending a successful rerun.
 
 ## Repositories
 
 | Repository | HEAD at report time | Release status |
 |---|---|---|
 | `pocket-onnx-bundles` | `d8a901d15b766d34da3c7db304d14d3f9f96c3fc` | Working-tree changes only |
-| `onnxvoice` | `86807d0dedebd15c61531649d54581b707dbc508` | Working-tree changes only; 0.2.20 not published |
+| `onnxvoice` | `86807d0dedebd15c61531649d54581b707dbc508` | Compatible 0.2.20+ dependency resolved by Actions run #90; worktree changes only |
 | `pocketsynth` | `b570db6be8d51cda5a26ff516074468cb4f54943` | Working-tree changes only; next compatible release not published |
 
 No commits were created.
@@ -45,16 +45,17 @@ The user confirmed that v2 does not support reference-audio cloning. The brief f
 | Catalog integrity | Passed: 7 bundles, 49 artifacts (`check-0037`) |
 | OnnxVoice catalog verification | Passed: 7 bundles (`check-0038`) |
 | Kokoro compatibility gate | Passed: 259 states and 7 representative syntheses (`check-0036`) |
-| Refresh workflow actionlint | Passed (`check-0040`) |
+| Refresh workflow actionlint | Passed after adding CPU runtime dependency and HF_TOKEN wiring (`check-0046`) |
+| OnnxVoice CPU and Pocket extras resolution | Passed; dependency graph includes `onnxruntime>=1.20` (`check-0047`) |
 | Pinned deterministic rebuilds | Two builds from the same resolved revisions were byte-identical |
 
 The K-state gate is per-state conditioning validation plus a representative synthesis for each bundle, not 259 separate audio-quality evaluations. No subjective listening, speaker-identity equivalence assessment, or Kokoro performance benchmark was completed. No quality, latency, or parity claim is made from tensor checks alone.
 
 ## Release sequence and blockers
 
-1. Build, wheel-smoke-test, and publish OnnxVoice 0.2.20.
+1. OnnxVoice 0.2.20+ resolves in Actions. The refresh workflow now installs the CPU extra and passes HF_TOKEN to the compatibility step; rerun it after this fix.
 2. Publish the next PocketSynth release with its `onnxvoice>=0.2.20,<0.3` requirement.
 3. Manually run the catalog refresh workflow. Require catalog integrity, all 259 state checks, representative synthesis, and deterministic rebuild to pass before promotion.
 4. Re-enable scheduled refresh only after the manual run succeeds.
 
-The workflow currently allows manual dispatch only and requires `onnxvoice[pocket]>=0.2.20,<0.3`. The OnnxVoice release is not published, so the workflow has not been run against the published wheel. No release or catalog publication has been attempted.
+The workflow now installs `onnxvoice[cpu,pocket]>=0.2.20,<0.3` and passes `HF_TOKEN` to compatibility checks. Actions run #90 failed because the prior `pocket` extra did not install ONNX Runtime. The corrected workflow has not yet been rerun. No catalog was published; scheduled refresh remains disabled.
